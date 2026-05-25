@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VideoApp</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Willkommen zurück</string>
+    <string name="username">Benutzername</string>
+    <string name="password">Passwort</string>
+    <string name="login_button">Anmelden</string>
+
+    <!-- Courses -->
+    <string name="courses_title">Meine Kurse</string>
+    <string name="no_courses">Keine Kurse verfügbar</string>
+    <string name="add_course">Kurs hinzufügen</string>
+    <string name="create_course">Kurs erstellen</string>
+    <string name="course_title">Kurstitel</string>
+    <string name="course_description_hint">Beschreibung (optional)</string>
+    <string name="course_created_success">Kurs erfolgreich erstellt</string>
+
+    <!-- Videos -->
+    <string name="videos_title">Videos</string>
+    <string name="no_videos">Keine Videos verfügbar</string>
+    <string name="upload_video">Video hochladen</string>
+    <string name="select_video">Video auswählen</string>
+    <string name="video_title">Videotitel</string>
+    <string name="video_description_hint">Beschreibung (optional)</string>
+    <string name="uploading_video">Video wird hochgeladen…</string>
+    <string name="video_uploaded_success">Video erfolgreich hochgeladen</string>
+
+    <!-- Video Player -->
+    <string name="video_player">Videoplayer</string>
+    <string name="completed_badge">✓ Abgeschlossen</string>
+    <string name="comments">Kommentare</string>
+    <string name="add_comment_hint">Kommentar hinzufügen…</string>
+    <string name="send_comment">Senden</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="statistics">Statistiken</string>
+    <string name="students">Schüler</string>
+    <string name="courses_stat">Kurse</string>
+    <string name="manage_students">Schüler verwalten</string>
+    <string name="no_students">Keine Schüler vorhanden</string>
+    <string name="add_student">Schüler hinzufügen</string>
+
+    <!-- Create Student -->
+    <string name="email">E-Mail</string>
+    <string name="confirm_password">Passwort wiederholen</string>
+    <string name="create_account">Konto erstellen</string>
+    <string name="student_created_success">Schüler erfolgreich erstellt</string>
+    <string name="delete_student">Schüler löschen</string>
+    <string name="delete_student_confirm">Möchten Sie den Schüler %s wirklich löschen?</string>
+    <string name="student_deleted_success">Schüler erfolgreich gelöscht</string>
+
+    <!-- Common -->
+    <string name="create">Erstellen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="delete">Löschen</string>
+    <string name="logout">Abmelden</string>
+
+    <!-- Errors -->
+    <string name="error_username_required">Benutzername ist erforderlich</string>
+    <string name="error_password_required">Passwort ist erforderlich</string>
+    <string name="error_email_required">E-Mail ist erforderlich</string>
+    <string name="error_confirm_password_required">Bitte Passwort bestätigen</string>
+    <string name="error_passwords_dont_match">Passwörter stimmen nicht überein</string>
+    <string name="error_title_required">Titel ist erforderlich</string>
+    <string name="error_username_taken">Benutzername bereits vergeben</string>
+    <string name="error_invalid_credentials">Ungültige Anmeldedaten</string>
+    <string name="error_network">Netzwerkfehler. Bitte erneut versuchen.</string>
+    <string name="error_loading_courses">Fehler beim Laden der Kurse</string>
+    <string name="error_loading_videos">Fehler beim Laden der Videos</string>
+    <string name="error_creating_course">Fehler beim Erstellen des Kurses</string>
+    <string name="error_uploading_video">Fehler beim Hochladen des Videos</string>
+    <string name="error_sending_comment">Fehler beim Senden des Kommentars</string>
+    <string name="error_creating_student">Fehler beim Erstellen des Schülers</string>
+    <string name="error_deleting_student">Fehler beim Löschen des Schülers</string>
+</resources>
