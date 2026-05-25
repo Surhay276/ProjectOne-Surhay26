@@ -6,3 +6,26 @@ build
 
 # Ignore Kotlin plugin data
 .kotlin
+
+# Maven build output
+target/
+
+# Android build output
+android/app/build/
+android/.gradle/
+android/local.properties
+
+# iOS build artifacts
+ios/*.xcodeproj/
+ios/*.xcworkspace/
+ios/.build/
+ios/DerivedData/
+
+# Runtime data
+backend/data/
+backend/videos/
+
+# IDE
+*.iml
+.idea/
+*.DS_Store
